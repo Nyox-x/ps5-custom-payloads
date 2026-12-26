@@ -1,0 +1,3 @@
+mirror_assets/
+__pycache__/
+*.pyc

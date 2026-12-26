@@ -1,0 +1,105 @@
+{
+  "name": "Nyox Custom PS5 Payloads",
+  "mirror_tag": "payloads-mirror",
+  "entries": [
+    {
+      "id": "vicetuner",
+      "name": "ViceTuner",
+      "repo": "HSgod/ps5-fpsunlocker-gta6",
+      "asset_regex": "^ViceTuner.*\\.elf$",
+      "category": "Games",
+      "description": "PS5 FPS unlocker & performance tuner (GTA VI / game tuning)."
+    },
+    {
+      "id": "ps5-cooling-system-center",
+      "name": "PS5 Cooling System Center Pro",
+      "repo": "strongt1me/ps5-cooling-system-center-pro",
+      "asset_regex": "^PS5_Cooling_System_Center.*\\.elf$",
+      "category": "Monitoring & Debugging",
+      "description": "Fan control, temperature monitoring and system center for jailbroken PS5."
+    },
+    {
+      "id": "ps5-fgng",
+      "name": "FGNG (PS5 Frame Generation)",
+      "repo": "Swordpdf/ps5-fgng",
+      "asset_regex": "^ps5-fg-ng-[0-9.]+\\.elf$",
+      "category": "Games",
+      "description": "FrameGen NextGeneration for PS5 (30->60, 40->120, 60->120)."
+    },
+    {
+      "id": "ps5-fgng-lsfg4",
+      "name": "FGNG LSFG4 Variant",
+      "repo": "Swordpdf/ps5-fgng",
+      "asset_regex": "^ps5-fg-ng-.*lsfg4.*\\.elf$",
+      "category": "Games",
+      "description": "FrameGen NextGeneration LSFG4 build for PS5."
+    },
+    {
+      "id": "vi-patch",
+      "name": "VI-Patch",
+      "repo": "ZiZc3/VI-Patch",
+      "asset_regex": "^vi-patch.*\\.elf$",
+      "category": "Games",
+      "description": "PS5 game patch payload (VI-Patch)."
+    },
+    {
+      "id": "lpz-framegen",
+      "name": "LPZ Framegen",
+      "repo": "Lilpez/LPZ-Framegen",
+      "asset_regex": "^lpz_framegen.*\\.elf$",
+      "category": "Games",
+      "description": "LPZ frame generation payload for PS5."
+    },
+    {
+      "id": "hearbridge-browser",
+      "name": "HearBridge Browser",
+      "repo": "X-F1REBALL-X/HearBridge-Browser",
+      "asset_regex": "^hearbridge-browser.*\\.elf$",
+      "include_prerelease": true,
+      "category": "Networking & Servers",
+      "description": "Stream PS5 console audio to any browser on your local network."
+    },
+    {
+      "id": "hearbridge-ps5",
+      "name": "HearBridge PS5 (Bluetooth Audio)",
+      "repo": "X-F1REBALL-X/HearBridge-PS5",
+      "asset_regex": "^HearBridge.*\\.elf$",
+      "category": "Utilities & Tools",
+      "description": "Play PS5 game audio on Bluetooth headphones or earbuds."
+    },
+    {
+      "id": "prosperomgr",
+      "name": "ProsperoMgr",
+      "repo": "notmaj0r/ProsperoMgr",
+      "asset_regex": "^ProsperoMgr.*\\.elf$",
+      "category": "Files & Saves",
+      "description": "All-in-one web-based file, PKG, save and system manager for PS5."
+    },
+    {
+      "id": "ntfs-browser",
+      "name": "PS5 NTFS Browser",
+      "repo": "abcde6543/PS5-NTFS-BROWSER",
+      "asset_regex": "^ntfs-browser.*\\.elf$",
+      "category": "Files & Saves",
+      "description": "Browse and copy files from NTFS USB drives directly on PS5."
+    },
+    {
+      "id": "syslang-zh-hans",
+      "name": "SysLang (简体中文)",
+      "repo": "owendswang/ps5-syslang",
+      "asset_regex": "^syslang-zh-Hans.*\\.elf$",
+      "include_prerelease": true,
+      "category": "System & Jailbreak",
+      "description": "Switch PS5 SceShellUI system language to Simplified Chinese (zh-Hans)."
+    },
+    {
+      "id": "syslang-zh-hant",
+      "name": "SysLang (繁體中文)",
+      "repo": "owendswang/ps5-syslang",
+      "asset_regex": "^syslang-zh-Hant.*\\.elf$",
+      "include_prerelease": true,
+      "category": "System & Jailbreak",
+      "description": "Switch PS5 SceShellUI system language to Traditional Chinese (zh-Hant)."
+    }
+  ]
+}
