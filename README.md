@@ -10,11 +10,11 @@ Auto-synced custom repository for **PS5 Payload Manager (`pldmgr`)**, updated au
 
 ## Tracked Payloads (12)
 
-_Last synced: 2026-12-26 04:43 UTC_
+_Last synced: 2026-12-26 13:21 UTC_
 
 | ID | Name | Version | Updated | Upstream |
 | :--- | :--- | :--- | :--- | :--- |
-| `ps5-cooling-system-center` | PS5 Cooling System Center Pro | `v2.17.5` | 2026-12-26 | [strongt1me/ps5-cooling-system-center-pro](https://github.com/strongt1me/ps5-cooling-system-center-pro/releases) |
+| `ps5-cooling-system-center` | PS5 Cooling System Center Pro | `v2.17.6` | 2026-12-26 | [strongt1me/ps5-cooling-system-center-pro](https://github.com/strongt1me/ps5-cooling-system-center-pro/releases) |
 | `vicetuner` | ViceTuner | `v2.4.3b` | 2026-12-25 | [HSgod/ViceTuner](https://github.com/HSgod/ViceTuner/releases) |
 | `hearbridge-ps5` | HearBridge PS5 (Bluetooth Audio) | `v1.5.3` | 2026-12-25 | [X-F1REBALL-X/HearBridge-PS5](https://github.com/X-F1REBALL-X/HearBridge-PS5/releases) |
 | `syslang-zh-hant` | SysLang (繁體中文) | `v0.4b` | 2026-12-22 | [owendswang/ps5-syslang](https://github.com/owendswang/ps5-syslang/releases) |
