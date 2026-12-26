@@ -103,9 +103,9 @@ def load_existing_manifest():
 def render_readme(catalog_name, payloads):
     now_str = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
     raw_url = (
-        f"https://raw.githubusercontent.com/{SELF_REPO}/main/payloads.json"
+        f"https://github.com/{SELF_REPO}/releases/download/catalog/payloads.json"
         if SELF_REPO
-        else "https://raw.githubusercontent.com/<owner>/<repo>/main/payloads.json"
+        else "https://github.com/<owner>/<repo>/releases/download/catalog/payloads.json"
     )
     lines = [
         f"# {catalog_name}",

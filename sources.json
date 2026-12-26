@@ -5,7 +5,7 @@
     {
       "id": "vicetuner",
       "name": "ViceTuner",
-      "repo": "HSgod/ps5-fpsunlocker-gta6",
+      "repo": "HSgod/ViceTuner",
       "asset_regex": "^ViceTuner.*\\.elf$",
       "category": "Games",
       "description": "PS5 FPS unlocker & performance tuner (GTA VI / game tuning)."
