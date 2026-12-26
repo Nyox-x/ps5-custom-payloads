@@ -1,0 +1,32 @@
+# Nyox Custom PS5 Payloads
+
+Auto-synced custom repository for **PS5 Payload Manager (`pldmgr`)**, updated automatically via GitHub Actions.
+
+## Add to PS5 Payload Manager
+
+1. Open `pldmgr` dashboard (`http://<PS5-IP>:8084`).
+2. Go to **Settings -> Manage Sources -> Add Source**.
+3. Paste: `https://raw.githubusercontent.com/Nyox-x/ps5-custom-payloads/main/payloads.json`
+
+## Tracked Payloads (12)
+
+_Last synced: 2026-12-26 04:41 UTC_
+
+| ID | Name | Version | Updated | Upstream |
+| :--- | :--- | :--- | :--- | :--- |
+| `ps5-cooling-system-center` | PS5 Cooling System Center Pro | `v2.17.5` | 2026-12-26 | [strongt1me/ps5-cooling-system-center-pro](https://github.com/strongt1me/ps5-cooling-system-center-pro/releases) |
+| `vicetuner` | ViceTuner | `v2.4.3b` | 2026-12-25 | [HSgod/ps5-fpsunlocker-gta6](https://github.com/HSgod/ps5-fpsunlocker-gta6/releases) |
+| `hearbridge-ps5` | HearBridge PS5 (Bluetooth Audio) | `v1.5.3` | 2026-12-25 | [X-F1REBALL-X/HearBridge-PS5](https://github.com/X-F1REBALL-X/HearBridge-PS5/releases) |
+| `syslang-zh-hant` | SysLang (繁體中文) | `v0.4b` | 2026-12-22 | [owendswang/ps5-syslang](https://github.com/owendswang/ps5-syslang/releases) |
+| `syslang-zh-hans` | SysLang (简体中文) | `v0.4b` | 2026-12-22 | [owendswang/ps5-syslang](https://github.com/owendswang/ps5-syslang/releases) |
+| `ps5-fgng-lsfg4` | FGNG LSFG4 Variant | `v1.0.0` | 2026-12-19 | [Swordpdf/ps5-fgng](https://github.com/Swordpdf/ps5-fgng/releases) |
+| `ps5-fgng` | FGNG (PS5 Frame Generation) | `v1.0.0` | 2026-12-19 | [Swordpdf/ps5-fgng](https://github.com/Swordpdf/ps5-fgng/releases) |
+| `lpz-framegen` | LPZ Framegen | `v2.0` | 2026-12-16 | [Lilpez/LPZ-Framegen](https://github.com/Lilpez/LPZ-Framegen/releases) |
+| `vi-patch` | VI-Patch | `v1.9.5` | 2026-12-06 | [ZiZc3/VI-Patch](https://github.com/ZiZc3/VI-Patch/releases) |
+| `ntfs-browser` | PS5 NTFS Browser | `v1.4.0` | 2026-11-22 | [abcde6543/PS5-NTFS-BROWSER](https://github.com/abcde6543/PS5-NTFS-BROWSER/releases) |
+| `prosperomgr` | ProsperoMgr | `v1.2.1` | 2026-11-15 | [notmaj0r/ProsperoMgr](https://github.com/notmaj0r/ProsperoMgr/releases) |
+| `hearbridge-browser` | HearBridge Browser | `v1.0.1-beta` | 2026-10-13 | [X-F1REBALL-X/HearBridge-Browser](https://github.com/X-F1REBALL-X/HearBridge-Browser/releases) |
+
+## Adding or Removing a Plugin
+
+Edit `sources.json` (even directly in the GitHub web editor) and commit. GitHub Actions will automatically re-sync `payloads.json`.
