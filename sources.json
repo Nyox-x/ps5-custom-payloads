@@ -27,6 +27,22 @@
       "description": "Lightweight custom fan curve & temperature monitor for PS5 with web panel."
     },
     {
+      "id": "ps5-cleanup",
+      "name": "PS5 Cleanup",
+      "repo": "xXBneutzerNameXx/PS5-Cleanup",
+      "asset_regex": "^ps5cleanup.*\\.elf$",
+      "category": "Utilities & Tools",
+      "description": "Clean up jailbroken PS5 junk, orphan icons and caches without reinstalling."
+    },
+    {
+      "id": "ps5-litejb",
+      "name": "PS5-LiteJB",
+      "repo": "Edigax/PS5-LiteJB",
+      "asset_regex": "^PS5_LiteJB.*\\.elf$",
+      "category": "Loaders",
+      "description": "100% offline PS5 homescreen WebKit autoloader (3.00-13.60) with Wobkot Relapse."
+    },
+    {
       "id": "ps5-fgng",
       "name": "FGNG (PS5 Frame Generation)",
       "repo": "Swordpdf/ps5-fgng",
