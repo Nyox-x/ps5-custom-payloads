@@ -72,6 +72,20 @@
       "details_url": "https://raw.githubusercontent.com/MiladRTX/Breeze/main/README.md"
     },
     {
+      "id": "ps5-cleanup",
+      "name": "PS5 Cleanup",
+      "filename": "ps5cleanup_v1.9.elf",
+      "url": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases/download/v1.9/ps5cleanup_v1.9.elf",
+      "version": "v1.9",
+      "last_update": "2026-12-23",
+      "category": "Utilities & Tools",
+      "description": "Clean up jailbroken PS5 junk, orphan icons and caches without reinstalling.",
+      "checksum": "991f4840dd048a7dbca6a0d03dd6c977d67cc7880c34c19f12b89c396fb76367",
+      "author": "xXBneutzerNameXx",
+      "source": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases",
+      "details_url": "https://raw.githubusercontent.com/xXBneutzerNameXx/PS5-Cleanup/main/README.md"
+    },
+    {
       "id": "syslang-zh-hant",
       "name": "SysLang (繁體中文)",
       "filename": "syslang-zh-Hant-v0.4b.elf",
@@ -140,6 +154,20 @@
       "author": "Lilpez",
       "source": "https://github.com/Lilpez/LPZ-Framegen/releases",
       "details_url": "https://raw.githubusercontent.com/Lilpez/LPZ-Framegen/main/README.md"
+    },
+    {
+      "id": "ps5-litejb",
+      "name": "PS5-LiteJB",
+      "filename": "PS5_LiteJB_v1.0.3.elf",
+      "url": "https://github.com/Edigax/PS5-LiteJB/releases/download/v1.0.3/PS5_LiteJB_v1.0.3.elf",
+      "version": "v1.0.3",
+      "last_update": "2026-12-10",
+      "category": "Loaders",
+      "description": "100% offline PS5 homescreen WebKit autoloader (3.00-13.60) with Wobkot Relapse.",
+      "checksum": "b58684ee7e72b81f8da25c0c2ed80276c3f07bfab84722df306085463e48b302",
+      "author": "Edigax",
+      "source": "https://github.com/Edigax/PS5-LiteJB/releases",
+      "details_url": "https://raw.githubusercontent.com/Edigax/PS5-LiteJB/main/README.md"
     },
     {
       "id": "vi-patch",
