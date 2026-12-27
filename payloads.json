@@ -2,6 +2,34 @@
   "name": "Nyox Custom PS5 Payloads",
   "payloads": [
     {
+      "id": "prosperomgr",
+      "name": "ProsperoMgr",
+      "filename": "ProsperoMgr.elf",
+      "url": "https://github.com/notmaj0r/ProsperoMgr/releases/download/v1.2.2/ProsperoMgr.elf",
+      "version": "v1.2.2",
+      "last_update": "2026-12-27",
+      "category": "Files & Saves",
+      "description": "All-in-one web-based file, PKG, save and system manager for PS5.",
+      "checksum": "642e132dbd4323a259a42278d32fd4f6ff8d3d74058b339ac689b5df998fb1b1",
+      "author": "notmaj0r",
+      "source": "https://github.com/notmaj0r/ProsperoMgr/releases",
+      "details_url": "https://raw.githubusercontent.com/notmaj0r/ProsperoMgr/main/README.md"
+    },
+    {
+      "id": "vicetuner",
+      "name": "ViceTuner",
+      "filename": "ViceTuner_v2.4.4.elf",
+      "url": "https://github.com/HSgod/ViceTuner/releases/download/v2.4.4/ViceTuner_v2.4.4.elf",
+      "version": "v2.4.4",
+      "last_update": "2026-12-26",
+      "category": "Games",
+      "description": "PS5 FPS unlocker & performance tuner (GTA VI / game tuning).",
+      "checksum": "ec3637ce619dadb31b15e117c5bb8e8ac5e974dfebf4fa6d5f79ea151549447c",
+      "author": "HSgod",
+      "source": "https://github.com/HSgod/ViceTuner/releases",
+      "details_url": "https://raw.githubusercontent.com/HSgod/ViceTuner/main/README.md"
+    },
+    {
       "id": "ps5-cooling-system-center",
       "name": "PS5 Cooling System Center Pro",
       "filename": "PS5_Cooling_System_Center_v2.17.6.elf",
@@ -16,20 +44,6 @@
       "details_url": "https://raw.githubusercontent.com/strongt1me/ps5-cooling-system-center-pro/main/README.md"
     },
     {
-      "id": "vicetuner",
-      "name": "ViceTuner",
-      "filename": "ViceTuner_v2.4.3b.elf",
-      "url": "https://github.com/HSgod/ViceTuner/releases/download/v2.4.3b/ViceTuner_v2.4.3b.elf",
-      "version": "v2.4.3b",
-      "last_update": "2026-12-25",
-      "category": "Games",
-      "description": "PS5 FPS unlocker & performance tuner (GTA VI / game tuning).",
-      "checksum": "43dc89cad9bed2ff37c02ca76dd924e907d68ba37cc96a91944883f1437354f8",
-      "author": "HSgod",
-      "source": "https://github.com/HSgod/ViceTuner/releases",
-      "details_url": "https://raw.githubusercontent.com/HSgod/ps5-fpsunlocker-gta6/main/README.md"
-    },
-    {
       "id": "hearbridge-ps5",
       "name": "HearBridge PS5 (Bluetooth Audio)",
       "filename": "HearBridge-1.5.3.elf",
@@ -42,6 +56,20 @@
       "author": "X-F1REBALL-X",
       "source": "https://github.com/X-F1REBALL-X/HearBridge-PS5/releases",
       "details_url": "https://raw.githubusercontent.com/X-F1REBALL-X/HearBridge-PS5/main/README.md"
+    },
+    {
+      "id": "breeze",
+      "name": "Breeze (Fan Control)",
+      "filename": "breeze.elf",
+      "url": "https://github.com/MiladRTX/Breeze/releases/download/v1.9.2/breeze.elf",
+      "version": "v1.9.2",
+      "last_update": "2026-12-25",
+      "category": "Monitoring & Debugging",
+      "description": "Lightweight custom fan curve & temperature monitor for PS5 with web panel.",
+      "checksum": "8c8c79a4776d136809e133a426c132d65451c56e1f5d8ca9802f881fca4eb50c",
+      "author": "MiladRTX",
+      "source": "https://github.com/MiladRTX/Breeze/releases",
+      "details_url": "https://raw.githubusercontent.com/MiladRTX/Breeze/main/README.md"
     },
     {
       "id": "syslang-zh-hant",
@@ -140,20 +168,6 @@
       "author": "abcde6543",
       "source": "https://github.com/abcde6543/PS5-NTFS-BROWSER/releases",
       "details_url": "https://raw.githubusercontent.com/abcde6543/PS5-NTFS-BROWSER/main/README.md"
-    },
-    {
-      "id": "prosperomgr",
-      "name": "ProsperoMgr",
-      "filename": "ProsperoMgr.elf",
-      "url": "https://github.com/notmaj0r/ProsperoMgr/releases/download/v1.2.1/ProsperoMgr.elf",
-      "version": "v1.2.1",
-      "last_update": "2026-11-15",
-      "category": "Files & Saves",
-      "description": "All-in-one web-based file, PKG, save and system manager for PS5.",
-      "checksum": "f9240e53ac5f035b36fb6eca2845dd49827eddfb133d1bbb2810b1a025db9c5b",
-      "author": "notmaj0r",
-      "source": "https://github.com/notmaj0r/ProsperoMgr/releases",
-      "details_url": "https://raw.githubusercontent.com/notmaj0r/ProsperoMgr/main/README.md"
     },
     {
       "id": "hearbridge-browser",
