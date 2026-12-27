@@ -1,3 +1,6 @@
 mirror_assets/
+_ps5_backup_*/
+scripts/sync_to_ps5.py
+PS5存档自动备份-*.txt
 __pycache__/
 *.pyc
