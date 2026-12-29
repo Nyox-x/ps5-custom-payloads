@@ -10,13 +10,13 @@ Auto-synced custom repository for **PS5 Payload Manager (`pldmgr`)**, updated au
 
 ## Tracked Payloads (15)
 
-_Last synced: 2026-12-28 22:37 UTC_
+_Last synced: 2026-12-29 07:19 UTC_
 
 | ID | Name | Version | Updated | Upstream |
 | :--- | :--- | :--- | :--- | :--- |
+| `ps5-cooling-system-center` | PS5 Cooling System Center Pro | `v2.17.7` | 2026-12-28 | [strongt1me/ps5-cooling-system-center-pro](https://github.com/strongt1me/ps5-cooling-system-center-pro/releases) |
 | `prosperomgr` | ProsperoMgr | `v1.2.2` | 2026-12-27 | [notmaj0r/ProsperoMgr](https://github.com/notmaj0r/ProsperoMgr/releases) |
 | `vicetuner` | ViceTuner | `v2.4.4` | 2026-12-26 | [HSgod/ViceTuner](https://github.com/HSgod/ViceTuner/releases) |
-| `ps5-cooling-system-center` | PS5 Cooling System Center Pro | `v2.17.6` | 2026-12-26 | [strongt1me/ps5-cooling-system-center-pro](https://github.com/strongt1me/ps5-cooling-system-center-pro/releases) |
 | `hearbridge-ps5` | HearBridge PS5 (Bluetooth Audio) | `v1.5.3` | 2026-12-25 | [X-F1REBALL-X/HearBridge-PS5](https://github.com/X-F1REBALL-X/HearBridge-PS5/releases) |
 | `breeze` | Breeze (Fan Control) | `v1.9.2` | 2026-12-25 | [MiladRTX/Breeze](https://github.com/MiladRTX/Breeze/releases) |
 | `ps5-cleanup` | PS5 Cleanup | `v1.9` | 2026-12-23 | [xXBneutzerNameXx/PS5-Cleanup](https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases) |
