@@ -8,9 +8,9 @@ Auto-synced custom repository for **PS5 Payload Manager (`pldmgr`)**, updated au
 2. Go to **Settings -> Manage Sources -> Add Source**.
 3. Paste: `https://github.com/Nyox-x/ps5-custom-payloads/releases/download/catalog/payloads.json`
 
-## Tracked Payloads (15)
+## Tracked Payloads (16)
 
-_Last synced: 2026-12-29 07:19 UTC_
+_Last synced: 2026-12-29 12:58 UTC_
 
 | ID | Name | Version | Updated | Upstream |
 | :--- | :--- | :--- | :--- | :--- |
@@ -19,6 +19,7 @@ _Last synced: 2026-12-29 07:19 UTC_
 | `vicetuner` | ViceTuner | `v2.4.4` | 2026-12-26 | [HSgod/ViceTuner](https://github.com/HSgod/ViceTuner/releases) |
 | `hearbridge-ps5` | HearBridge PS5 (Bluetooth Audio) | `v1.5.3` | 2026-12-25 | [X-F1REBALL-X/HearBridge-PS5](https://github.com/X-F1REBALL-X/HearBridge-PS5/releases) |
 | `breeze` | Breeze (Fan Control) | `v1.9.2` | 2026-12-25 | [MiladRTX/Breeze](https://github.com/MiladRTX/Breeze/releases) |
+| `ps5-vicefx` | ViceFX (FSR4 + FrameGen) | `v1.1.2` | 2026-12-24 | [windystrife/ps5-vicefx](https://github.com/windystrife/ps5-vicefx/releases) |
 | `ps5-cleanup` | PS5 Cleanup | `v1.9` | 2026-12-23 | [xXBneutzerNameXx/PS5-Cleanup](https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases) |
 | `syslang-zh-hant` | SysLang (繁體中文) | `v0.4b` | 2026-12-22 | [owendswang/ps5-syslang](https://github.com/owendswang/ps5-syslang/releases) |
 | `syslang-zh-hans` | SysLang (简体中文) | `v0.4b` | 2026-12-22 | [owendswang/ps5-syslang](https://github.com/owendswang/ps5-syslang/releases) |
