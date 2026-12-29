@@ -10,7 +10,7 @@ Auto-synced custom repository for **PS5 Payload Manager (`pldmgr`)**, updated au
 
 ## Tracked Payloads (16)
 
-_Last synced: 2026-12-29 12:58 UTC_
+_Last synced: 2026-12-29 20:05 UTC_
 
 | ID | Name | Version | Updated | Upstream |
 | :--- | :--- | :--- | :--- | :--- |
