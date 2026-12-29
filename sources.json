@@ -11,6 +11,14 @@
       "description": "PS5 FPS unlocker & performance tuner (GTA VI / game tuning)."
     },
     {
+      "id": "ps5-vicefx",
+      "name": "ViceFX (FSR4 + FrameGen)",
+      "repo": "windystrife/ps5-vicefx",
+      "asset_regex": "^ps5-vicefx-.*\\.elf$",
+      "category": "Games",
+      "description": "FSR4-SOLIZ / FSR 4.1.2 upscaling, MOTION/FSR3/LSFG frame generation & WINDYFILM/WINDYLIGHTING for GTA VI on PS5."
+    },
+    {
       "id": "ps5-cooling-system-center",
       "name": "PS5 Cooling System Center Pro",
       "repo": "strongt1me/ps5-cooling-system-center-pro",
