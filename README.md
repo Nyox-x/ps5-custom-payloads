@@ -10,17 +10,17 @@ Auto-synced custom repository for **PS5 Payload Manager (`pldmgr`)**, updated au
 
 ## Tracked Payloads (16)
 
-_Last synced: 2026-12-31 06:40 UTC_
+_Last synced: 2026-12-31 19:57 UTC_
 
 | ID | Name | Version | Updated | Upstream |
 | :--- | :--- | :--- | :--- | :--- |
-| `ps5-cooling-system-center` | PS5 Cooling System Center Pro | `v2.17.7` | 2026-12-28 | [strongt1me/ps5-cooling-system-center-pro](https://github.com/strongt1me/ps5-cooling-system-center-pro/releases) |
+| `ps5-cooling-system-center` | PS5 Cooling System Center Pro | `v2.17.8` | 2026-12-31 | [strongt1me/ps5-cooling-system-center-pro](https://github.com/strongt1me/ps5-cooling-system-center-pro/releases) |
+| `ps5-cleanup` | PS5 Cleanup | `v2.0` | 2026-12-31 | [xXBneutzerNameXx/PS5-Cleanup](https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases) |
 | `prosperomgr` | ProsperoMgr | `v1.2.2` | 2026-12-27 | [notmaj0r/ProsperoMgr](https://github.com/notmaj0r/ProsperoMgr/releases) |
 | `vicetuner` | ViceTuner | `v2.4.4` | 2026-12-26 | [HSgod/ViceTuner](https://github.com/HSgod/ViceTuner/releases) |
 | `hearbridge-ps5` | HearBridge PS5 (Bluetooth Audio) | `v1.5.3` | 2026-12-25 | [X-F1REBALL-X/HearBridge-PS5](https://github.com/X-F1REBALL-X/HearBridge-PS5/releases) |
 | `breeze` | Breeze (Fan Control) | `v1.9.2` | 2026-12-25 | [MiladRTX/Breeze](https://github.com/MiladRTX/Breeze/releases) |
 | `ps5-vicefx` | ViceFX (FSR4 + FrameGen) | `v1.1.2` | 2026-12-24 | [windystrife/ps5-vicefx](https://github.com/windystrife/ps5-vicefx/releases) |
-| `ps5-cleanup` | PS5 Cleanup | `v1.9` | 2026-12-23 | [xXBneutzerNameXx/PS5-Cleanup](https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases) |
 | `syslang-zh-hant` | SysLang (繁體中文) | `v0.4b` | 2026-12-22 | [owendswang/ps5-syslang](https://github.com/owendswang/ps5-syslang/releases) |
 | `syslang-zh-hans` | SysLang (简体中文) | `v0.4b` | 2026-12-22 | [owendswang/ps5-syslang](https://github.com/owendswang/ps5-syslang/releases) |
 | `ps5-fgng-lsfg4` | FGNG LSFG4 Variant | `v1.0.0` | 2026-12-19 | [Swordpdf/ps5-fgng](https://github.com/Swordpdf/ps5-fgng/releases) |

@@ -4,16 +4,30 @@
     {
       "id": "ps5-cooling-system-center",
       "name": "PS5 Cooling System Center Pro",
-      "filename": "PS5_Cooling_System_Center_v2.17.7.elf",
-      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.17.7/PS5_Cooling_System_Center_v2.17.7.elf",
-      "version": "v2.17.7",
-      "last_update": "2026-12-28",
+      "filename": "PS5_Cooling_System_Center_v2.17.8.elf",
+      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.17.8/PS5_Cooling_System_Center_v2.17.8.elf",
+      "version": "v2.17.8",
+      "last_update": "2026-12-31",
       "category": "Monitoring & Debugging",
       "description": "Fan control, temperature monitoring and system center for jailbroken PS5.",
-      "checksum": "346f4ee502cb86d7fb9f395813186649227e166b855b54689126976a0b4b9e60",
+      "checksum": "88252b2ea7780bc3548e4822ba0de54ef1876a64f6f7c7f3b5ac4ecf3983fa27",
       "author": "strongt1me",
       "source": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases",
       "details_url": "https://raw.githubusercontent.com/strongt1me/ps5-cooling-system-center-pro/main/README.md"
+    },
+    {
+      "id": "ps5-cleanup",
+      "name": "PS5 Cleanup",
+      "filename": "ps5cleanup_v2.0.elf",
+      "url": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases/download/v2.0/ps5cleanup_v2.0.elf",
+      "version": "v2.0",
+      "last_update": "2026-12-31",
+      "category": "Utilities & Tools",
+      "description": "Clean up jailbroken PS5 junk, orphan icons and caches without reinstalling.",
+      "checksum": "de7a7ba7d8ca40ddbb5da025023ae659acf7b33e5bcc019642bdbd511aa83369",
+      "author": "xXBneutzerNameXx",
+      "source": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases",
+      "details_url": "https://raw.githubusercontent.com/xXBneutzerNameXx/PS5-Cleanup/main/README.md"
     },
     {
       "id": "prosperomgr",
@@ -84,20 +98,6 @@
       "author": "windystrife",
       "source": "https://github.com/windystrife/ps5-vicefx/releases",
       "details_url": "https://raw.githubusercontent.com/windystrife/ps5-vicefx/main/README.md"
-    },
-    {
-      "id": "ps5-cleanup",
-      "name": "PS5 Cleanup",
-      "filename": "ps5cleanup_v1.9.elf",
-      "url": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases/download/v1.9/ps5cleanup_v1.9.elf",
-      "version": "v1.9",
-      "last_update": "2026-12-23",
-      "category": "Utilities & Tools",
-      "description": "Clean up jailbroken PS5 junk, orphan icons and caches without reinstalling.",
-      "checksum": "991f4840dd048a7dbca6a0d03dd6c977d67cc7880c34c19f12b89c396fb76367",
-      "author": "xXBneutzerNameXx",
-      "source": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases",
-      "details_url": "https://raw.githubusercontent.com/xXBneutzerNameXx/PS5-Cleanup/main/README.md"
     },
     {
       "id": "syslang-zh-hant",
