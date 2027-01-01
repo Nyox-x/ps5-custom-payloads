@@ -10,10 +10,12 @@ Auto-synced custom repository for **PS5 Payload Manager (`pldmgr`)**, updated au
 
 ## Tracked Payloads (16)
 
-_Last synced: 2026-12-31 19:57 UTC_
+_Last synced: 2027-01-01 07:08 UTC_
 
 | ID | Name | Version | Updated | Upstream |
 | :--- | :--- | :--- | :--- | :--- |
+| `ps5-fgng-lsfg4` | FGNG LSFG4 Variant | `v1.0.1` | 2026-12-31 | [Swordpdf/ps5-fgng](https://github.com/Swordpdf/ps5-fgng/releases) |
+| `ps5-fgng` | FGNG (PS5 Frame Generation) | `v1.0.1` | 2026-12-31 | [Swordpdf/ps5-fgng](https://github.com/Swordpdf/ps5-fgng/releases) |
 | `ps5-cooling-system-center` | PS5 Cooling System Center Pro | `v2.17.8` | 2026-12-31 | [strongt1me/ps5-cooling-system-center-pro](https://github.com/strongt1me/ps5-cooling-system-center-pro/releases) |
 | `ps5-cleanup` | PS5 Cleanup | `v2.0` | 2026-12-31 | [xXBneutzerNameXx/PS5-Cleanup](https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases) |
 | `prosperomgr` | ProsperoMgr | `v1.2.2` | 2026-12-27 | [notmaj0r/ProsperoMgr](https://github.com/notmaj0r/ProsperoMgr/releases) |
@@ -23,8 +25,6 @@ _Last synced: 2026-12-31 19:57 UTC_
 | `ps5-vicefx` | ViceFX (FSR4 + FrameGen) | `v1.1.2` | 2026-12-24 | [windystrife/ps5-vicefx](https://github.com/windystrife/ps5-vicefx/releases) |
 | `syslang-zh-hant` | SysLang (繁體中文) | `v0.4b` | 2026-12-22 | [owendswang/ps5-syslang](https://github.com/owendswang/ps5-syslang/releases) |
 | `syslang-zh-hans` | SysLang (简体中文) | `v0.4b` | 2026-12-22 | [owendswang/ps5-syslang](https://github.com/owendswang/ps5-syslang/releases) |
-| `ps5-fgng-lsfg4` | FGNG LSFG4 Variant | `v1.0.0` | 2026-12-19 | [Swordpdf/ps5-fgng](https://github.com/Swordpdf/ps5-fgng/releases) |
-| `ps5-fgng` | FGNG (PS5 Frame Generation) | `v1.0.0` | 2026-12-19 | [Swordpdf/ps5-fgng](https://github.com/Swordpdf/ps5-fgng/releases) |
 | `lpz-framegen` | LPZ Framegen | `v2.0` | 2026-12-16 | [Lilpez/LPZ-Framegen](https://github.com/Lilpez/LPZ-Framegen/releases) |
 | `ps5-litejb` | PS5-LiteJB | `v1.0.3` | 2026-12-10 | [Edigax/PS5-LiteJB](https://github.com/Edigax/PS5-LiteJB/releases) |
 | `vi-patch` | VI-Patch | `v1.9.5` | 2026-12-06 | [ZiZc3/VI-Patch](https://github.com/ZiZc3/VI-Patch/releases) |

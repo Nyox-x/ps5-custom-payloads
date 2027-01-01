@@ -2,6 +2,34 @@
   "name": "Nyox Custom PS5 Payloads",
   "payloads": [
     {
+      "id": "ps5-fgng-lsfg4",
+      "name": "FGNG LSFG4 Variant",
+      "filename": "ps5-fg-ng-1.0.1-lsfg4.elf",
+      "url": "https://github.com/Swordpdf/ps5-fgng/releases/download/v1.0.1/ps5-fg-ng-1.0.1-lsfg4.elf",
+      "version": "v1.0.1",
+      "last_update": "2026-12-31",
+      "category": "Games",
+      "description": "FrameGen NextGeneration LSFG4 build for PS5.",
+      "checksum": "440004e937162c1edb1bcedadbc02d8006fed1320362539565e9eb4f8f8f025a",
+      "author": "Swordpdf",
+      "source": "https://github.com/Swordpdf/ps5-fgng/releases",
+      "details_url": "https://raw.githubusercontent.com/Swordpdf/ps5-fgng/main/README.md"
+    },
+    {
+      "id": "ps5-fgng",
+      "name": "FGNG (PS5 Frame Generation)",
+      "filename": "ps5-fg-ng-1.0.1.elf",
+      "url": "https://github.com/Swordpdf/ps5-fgng/releases/download/v1.0.1/ps5-fg-ng-1.0.1.elf",
+      "version": "v1.0.1",
+      "last_update": "2026-12-31",
+      "category": "Games",
+      "description": "FrameGen NextGeneration for PS5 (30->60, 40->120, 60->120).",
+      "checksum": "b0c908816b1eb69a176b6e890b55debd07c4fa62d721468c072d7680b0b4ff22",
+      "author": "Swordpdf",
+      "source": "https://github.com/Swordpdf/ps5-fgng/releases",
+      "details_url": "https://raw.githubusercontent.com/Swordpdf/ps5-fgng/main/README.md"
+    },
+    {
       "id": "ps5-cooling-system-center",
       "name": "PS5 Cooling System Center Pro",
       "filename": "PS5_Cooling_System_Center_v2.17.8.elf",
@@ -126,34 +154,6 @@
       "author": "owendswang",
       "source": "https://github.com/owendswang/ps5-syslang/releases",
       "details_url": "https://raw.githubusercontent.com/owendswang/ps5-syslang/main/README.md"
-    },
-    {
-      "id": "ps5-fgng-lsfg4",
-      "name": "FGNG LSFG4 Variant",
-      "filename": "ps5-fg-ng-1.0.0-lsfg4.elf",
-      "url": "https://github.com/Swordpdf/ps5-fgng/releases/download/v1.0.0/ps5-fg-ng-1.0.0-lsfg4.elf",
-      "version": "v1.0.0",
-      "last_update": "2026-12-19",
-      "category": "Games",
-      "description": "FrameGen NextGeneration LSFG4 build for PS5.",
-      "checksum": "14d3dd14358d66d9eb28c3e7163890781738f6af61247ebde5f914cb271929a0",
-      "author": "Swordpdf",
-      "source": "https://github.com/Swordpdf/ps5-fgng/releases",
-      "details_url": "https://raw.githubusercontent.com/Swordpdf/ps5-fgng/main/README.md"
-    },
-    {
-      "id": "ps5-fgng",
-      "name": "FGNG (PS5 Frame Generation)",
-      "filename": "ps5-fg-ng-1.0.0.elf",
-      "url": "https://github.com/Swordpdf/ps5-fgng/releases/download/v1.0.0/ps5-fg-ng-1.0.0.elf",
-      "version": "v1.0.0",
-      "last_update": "2026-12-19",
-      "category": "Games",
-      "description": "FrameGen NextGeneration for PS5 (30->60, 40->120, 60->120).",
-      "checksum": "9b79acc5b03b15d8e711c2a06d507e2817a5af99eeb4b23b517629880c884156",
-      "author": "Swordpdf",
-      "source": "https://github.com/Swordpdf/ps5-fgng/releases",
-      "details_url": "https://raw.githubusercontent.com/Swordpdf/ps5-fgng/main/README.md"
     },
     {
       "id": "lpz-framegen",
