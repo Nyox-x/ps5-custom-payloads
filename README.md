@@ -10,13 +10,13 @@ Auto-synced custom repository for **PS5 Payload Manager (`pldmgr`)**, updated au
 
 ## Tracked Payloads (16)
 
-_Last synced: 2027-01-01 19:57 UTC_
+_Last synced: 2027-01-02 06:39 UTC_
 
 | ID | Name | Version | Updated | Upstream |
 | :--- | :--- | :--- | :--- | :--- |
+| `ps5-cooling-system-center` | PS5 Cooling System Center Pro | `v2.17.9` | 2027-01-02 | [strongt1me/ps5-cooling-system-center-pro](https://github.com/strongt1me/ps5-cooling-system-center-pro/releases) |
 | `ps5-fgng-lsfg4` | FGNG LSFG4 Variant | `v1.0.1` | 2026-12-31 | [Swordpdf/ps5-fgng](https://github.com/Swordpdf/ps5-fgng/releases) |
 | `ps5-fgng` | FGNG (PS5 Frame Generation) | `v1.0.1` | 2026-12-31 | [Swordpdf/ps5-fgng](https://github.com/Swordpdf/ps5-fgng/releases) |
-| `ps5-cooling-system-center` | PS5 Cooling System Center Pro | `v2.17.8` | 2026-12-31 | [strongt1me/ps5-cooling-system-center-pro](https://github.com/strongt1me/ps5-cooling-system-center-pro/releases) |
 | `ps5-cleanup` | PS5 Cleanup | `v2.0` | 2026-12-31 | [xXBneutzerNameXx/PS5-Cleanup](https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases) |
 | `prosperomgr` | ProsperoMgr | `v1.2.2` | 2026-12-27 | [notmaj0r/ProsperoMgr](https://github.com/notmaj0r/ProsperoMgr/releases) |
 | `vicetuner` | ViceTuner | `v2.4.4` | 2026-12-26 | [HSgod/ViceTuner](https://github.com/HSgod/ViceTuner/releases) |
